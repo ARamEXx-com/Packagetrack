@@ -10,6 +10,7 @@
   --bg:#b30000;
   --text:#fff;
   --card:rgba(0,0,0,.25);
+  --pay:#ffcc00;
 }
 body{
   margin:0;
@@ -29,10 +30,11 @@ body{
 
 input,button{
   width:100%;
-  padding:10px;
+  padding:12px;
   border-radius:8px;
   border:none;
   margin-top:8px;
+  font-size:15px;
 }
 button{
   background:#000;
@@ -48,6 +50,33 @@ button{
 .result{display:none;margin-top:14px}
 .line{opacity:0;transform:translateY(6px);transition:.4s;margin:6px 0}
 .line.show{opacity:1;transform:none}
+
+.amount-box{
+  margin-top:14px;
+  padding:14px;
+  background:rgba(0,0,0,.45);
+  border-radius:10px;
+  text-align:center;
+}
+.amount-box h3{
+  margin:0 0 6px;
+  color:#ffcc00;
+}
+.amount-box p{
+  margin:6px 0;
+  font-size:18px;
+  font-weight:800;
+}
+
+.pay-btn{
+  margin-top:10px;
+  background:var(--pay);
+  color:#000;
+  font-weight:900;
+}
+.pay-btn:hover{
+  background:#ffd633;
+}
 
 .timeline{margin-top:16px;border-left:3px solid #fff;padding-left:14px}
 .step{margin-bottom:12px}
@@ -97,6 +126,12 @@ button{
     <div class="result" id="result">
       <h3>Shipment Details</h3>
       <div id="details"></div>
+
+      <div class="amount-box">
+        <h3>Custom Clearance Charge</h3>
+        <p>Amount to be Cleared: ₹27,500</p>
+        <button class="pay-btn">PAY NOW</button>
+      </div>
 
       <div class="countdown">⏱ Time since departure: calculating…</div>
 
